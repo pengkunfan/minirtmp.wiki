@@ -13,4 +13,6 @@ https://www.cnblogs.com/jiyukai/p/9459983.html fenbushi
 https://brands.cnblogs.com/agora/p/279 应用于实时视频通信的深度学习算法研究
 
 rtmp://58.200.131.2:1935/livetv/hunantv
+https://www.cnblogs.com/babosa/p/8993591.html EasyPlayer RTSP Windows专用播放器
+https://blog.csdn.net/renhui1112/article/details/80907668 RTMP/RTSP直播播放器的几种选择
 
